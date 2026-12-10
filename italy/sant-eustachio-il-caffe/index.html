@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sant&#x27;Eustachio Il Caffè — Centro Storico, Roma</title>
+<meta name="description" content="Sant&#x27;Eustachio Il Caffè, Torrefazione a legna dal 1938, a due passi dal Pantheon: il tempio dell&#x27;espresso romano. — Piazza Sant&#x27;Eustachio 82, Roma.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Ccircle%20cx%3D%2732%27%20cy%3D%2732%27%20r%3D%2730%27%20fill%3D%27%231d3a5f%27/%3E%3Ccircle%20cx%3D%2732%27%20cy%3D%2732%27%20r%3D%2730%27%20fill%3D%27none%27%20stroke%3D%27%23c9a227%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2741%27%20font-family%3D%27Arial%27%20font-size%3D%2724%27%20font-weight%3D%27bold%27%20fill%3D%27%23fff%27%20text-anchor%3D%27middle%27%3ESE%3C/text%3E%3C/svg%3E">
+<style>:root{--c1:#1d3a5f;--c2:#c9a227}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.55;color:#2b2620;background:#faf6ef;overflow-x:hidden}
+h1,h2,h3{font-family:'Segoe UI',Arial,sans-serif;letter-spacing:.02em}
+a{color:inherit}
+.wrap{max-width:720px;margin:0 auto;padding:0 14px}
+header{background:var(--c1);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.top{display:flex;align-items:center;gap:10px;padding:10px 14px;max-width:720px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:9px;text-decoration:none;flex:1;min-width:0}
+.mark{width:38px;height:38px;flex:0 0 38px;border-radius:50%;background:var(--c2);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:700;font-size:15px}
+.logo b{font-family:'Segoe UI',Arial,sans-serif;font-size:16px;line-height:1.15;display:block}
+.logo small{font-size:11px;opacity:.85;display:block}
+nav{display:flex;flex-wrap:wrap;gap:4px;padding:0 14px 9px;max-width:720px;margin:0 auto}
+nav button{font-family:'Segoe UI',Arial,sans-serif;font-size:13px;padding:6px 11px;border:1px solid rgba(255,255,255,.45);background:transparent;color:#fff;border-radius:20px;cursor:pointer}
+nav button.on{background:var(--c2);border-color:var(--c2)}
+.hero{background:linear-gradient(135deg,var(--c1) 0%,var(--c2) 130%);color:#fff;text-align:center;padding:34px 16px 30px}
+.hero .cup{width:64px;height:64px;margin:0 auto 10px;opacity:.95}
+.hero h1{font-size:26px;line-height:1.2;margin-bottom:6px}
+.hero p.sub{font-size:14px;opacity:.92;max-width:480px;margin:0 auto 16px}
+.cta{display:inline-block;font-family:'Segoe UI',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;background:#fff;color:var(--c1);padding:9px 16px;border-radius:22px;margin:3px}
+.cta.ghost{background:transparent;color:#fff;border:1.5px solid #fff}
+section.page{display:none;padding:20px 0 8px}
+section.page.on{display:block}
+h2{font-size:19px;color:var(--c1);margin:4px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--c2)}
+h3{font-size:15.5px;color:var(--c1);margin:16px 0 6px}
+p{margin:0 0 10px}
+.cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px;margin:12px 0}
+.card{background:#fff;border:1px solid #e8ddcb;border-radius:10px;padding:11px 10px;text-align:center}
+.card .ic{font-size:22px;line-height:1}
+.card b{font-family:'Segoe UI',Arial,sans-serif;font-size:13px;display:block;margin:6px 0 3px;color:var(--c1)}
+.card span{font-size:12.5px;color:#5c5347}
+.menu-cat{margin-bottom:6px}
+.mi{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:7px 2px;border-bottom:1px dotted #cbbfa5}
+.mi b{font-size:14.5px;font-weight:600}
+.mi span{font-size:12.5px;color:#6b5f4f;display:block}
+.mi .pr{font-family:'Segoe UI',Arial,sans-serif;font-weight:700;color:var(--c1);white-space:nowrap;font-size:14.5px}
+.note{font-size:12.5px;color:#6b5f4f;font-style:italic}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:12px 0}
+.tile{border-radius:10px;min-height:104px;display:flex;flex-direction:column;justify-content:flex-end;padding:10px;color:#fff;background:linear-gradient(150deg,var(--g1),var(--g2))}
+.tile b{font-family:'Segoe UI',Arial,sans-serif;font-size:13.5px}
+.tile span{font-size:12px;opacity:.92}
+.tile svg{width:30px;height:30px;margin-bottom:6px;opacity:.95}
+.info{background:#fff;border:1px solid #e8ddcb;border-radius:10px;padding:13px 14px;margin:10px 0}
+.info p{margin:0 0 6px;font-size:14.5px}
+.info b{color:var(--c1)}
+.hours{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0}
+.hours td{padding:5px 2px;border-bottom:1px dotted #ddd}
+.hours td:last-child{text-align:right;font-weight:600}
+.btn{display:inline-block;font-family:'Segoe UI',Arial,sans-serif;font-size:13.5px;font-weight:600;text-decoration:none;background:var(--c1);color:#fff;padding:9px 15px;border-radius:20px;margin:3px 4px 3px 0;border:0;cursor:pointer}
+.btn.wa{background:#1faa55}
+.btn.ghost{background:#fff;color:var(--c1);border:1.5px solid var(--c1)}
+form label{font-family:'Segoe UI',Arial,sans-serif;font-size:13px;font-weight:600;display:block;margin:10px 0 4px;color:var(--c1)}
+form input,form textarea,form select{width:100%;font-size:14.5px;font-family:inherit;padding:9px 10px;border:1px solid #cbbfa5;border-radius:8px;background:#fff}
+form textarea{min-height:84px;resize:vertical}
+footer{background:var(--c1);color:#fff;text-align:center;padding:18px 14px 22px;font-size:12.5px;margin-top:22px}
+footer p{margin:0 0 5px;opacity:.92}
+footer .disc{font-size:11.5px;opacity:.75}
+@media(max-width:480px){
+ body{font-size:14px}
+ .hero h1{font-size:22px}
+ .cards{grid-template-columns:1fr 1fr}
+ .gal{grid-template-columns:1fr 1fr}
+ .top{padding:8px 12px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <a class="logo" href="#home" onclick="go('home');return false"><span class="mark">SE</span><span><b>Sant&#x27;Eustachio Il Caffè</b><small>Centro Storico · Roma</small></span></a>
+    <a class="cta ghost" style="padding:7px 13px" href="tel:+390668802048">Chiama</a>
+  </div>
+  <nav id="nav">
+    <button data-p="home" class="on" onclick="go('home')">Home</button>
+    <button data-p="menu" onclick="go('menu')">Menù</button>
+    <button data-p="noi" onclick="go('noi')">Chi Siamo</button>
+    <button data-p="contatti" onclick="go('contatti')">Contatti</button>
+  </nav>
+</header>
+
+<div class="hero">
+  <svg class="cup" viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"><path d="M14 22h34v12a14 14 0 0 1-14 14h-6a14 14 0 0 1-14-14V22z" fill="rgba(255,255,255,.18)"/><path d="M48 24h4a6 6 0 0 1 0 12h-5"/><path d="M20 14c0-3 3-3 3-6M30 14c0-3 3-3 3-6M40 14c0-3 3-3 3-6"/><path d="M12 56h40"/></svg>
+  <h1>Sant&#x27;Eustachio Il Caffè</h1>
+  <p class="sub">Torrefazione a legna dal 1938, a due passi dal Pantheon: il tempio dell&#x27;espresso romano.</p>
+  <a class="cta" href="#menu" onclick="go('menu');return false">Scopri il menù</a>
+  <a class="cta ghost" href="https://wa.me/390668802048?text=Buongiorno%2C%20vorrei%20informazioni%20su%20Sant%27Eustachio%20Il%20Caff%C3%A8.">WhatsApp</a>
+</div>
+
+<main class="wrap">
+<section class="page on" id="pg-home">
+  <h2>Benvenuti da Sant&#x27;Eustachio</h2>
+  <p>Dal 1938, in un locale che esisteva già nel 1800 con il nome di “Caffè e Latte”, Sant'Eustachio Il Caffè è la più antica torrefazione del Centro Storico di Roma. Il caffè viene tostato a legna, come una volta, e servito in un ambiente che conserva mosaici e arredi originali.</p>
+  <div class="cards"><div class='card'><div class='ic'>☕</div><b>Torrefazione a legna</b><span>Dal 1938, tostatura lenta e artigianale</span></div><div class='card'><div class='ic'>🌱</div><b>100% arabica</b><span>Miscela bio ed equosolidale</span></div><div class='card'><div class='ic'>🏛️</div><b>Cuore di Roma</b><span>Tra Pantheon e Piazza Navona</span></div></div>
+  <h3>Il nostro invito</h3>
+  <p>Fermati al banco per il nostro Gran Caffè, preparato con la miscela 100% arabica dei presidi Slow Food, oppure accomodati per una colazione lenta tra Pantheon e Piazza Navona.</p>
+  <p><a class="btn" href="#menu" onclick="go('menu');return false">Vedi il menù</a>
+  <a class="btn wa" href="https://wa.me/390668802048">Ordina su WhatsApp</a></p>
+  <div class="info"><p><b>Dove:</b> Piazza Sant&#x27;Eustachio 82, 00186 Roma</p>
+  <p><b>Telefono:</b> <a href="tel:+390668802048">+39 06 6880 2048</a></p>
+  <p><b>Orari:</b> Dom–Gio 7:30–1:00 · Ven 7:30–1:30 · Sab 7:30–2:00</p></div>
+</section>
+
+<section class="page" id="pg-menu">
+  <h2>Il nostro menù</h2>
+  <p class="note">Prezzi al banco; il servizio al tavolo può variare. Chiedi le proposte del giorno.</p>
+  <div class="menu-cat"><h3>Caffetteria</h3>
+<div class='mi'><div><b>Espresso</b><span>La miscela della casa</span></div><div class='pr'>€ 1,50</div></div>
+<div class='mi'><div><b>Gran Caffè Sant&#x27;Eustachio</b><span>Il nostro espresso speciale, dolce e cremoso</span></div><div class='pr'>€ 2,00</div></div>
+<div class='mi'><div><b>Cappuccino</b><span>Schiuma densa di latte fresco</span></div><div class='pr'>€ 2,00</div></div>
+<div class='mi'><div><b>Marocchino</b><span>Espresso, cacao e latte in tazzina di vetro</span></div><div class='pr'>€ 1,80</div></div>
+<div class='mi'><div><b>Caffè shakerato</b><span>Espresso freddo shakerato con ghiaccio</span></div><div class='pr'>€ 3,50</div></div>
+<div class='mi'><div><b>Cioccolata calda</b><span>Densa, con panna a parte</span></div><div class='pr'>€ 4,50</div></div>
+<h3>Colazione e dolci</h3>
+<div class='mi'><div><b>Cornetto vuoto</b><span>Sfoglia fragrante, fatto al mattino</span></div><div class='pr'>€ 1,80</div></div>
+<div class='mi'><div><b>Cornetto alla crema</b><span>Crema pasticcera della casa</span></div><div class='pr'>€ 2,20</div></div>
+<div class='mi'><div><b>Maritozzo con la panna</b><span>Il classico romano</span></div><div class='pr'>€ 3,00</div></div>
+<div class='mi'><div><b>Torta della casa</b><span>La fetta del giorno</span></div><div class='pr'>€ 5,00</div></div>
+<div class='mi'><div><b>Biscotti artigianali</b><span>Confezione da 200 g</span></div><div class='pr'>€ 6,00</div></div>
+<h3>Da asporto</h3>
+<div class='mi'><div><b>Miscela in grani 250 g</b><span>Per l&#x27;espresso di casa</span></div><div class='pr'>€ 9,00</div></div>
+<div class='mi'><div><b>Miscela macinata 250 g</b><span>Per moka e filtro</span></div><div class='pr'>€ 9,00</div></div>
+<div class='mi'><div><b>Tazzina Sant&#x27;Eustachio</b><span>Il ricordo del locale</span></div><div class='pr'>€ 8,00</div></div></div>
+  <p class="note">Allergeni: chiedi al personale la lista completa. Opzioni senza glutine e senza lattosio su richiesta, dove possibile.</p>
+  <p><a class="btn wa" href="https://wa.me/390668802048?text=Buongiorno%2C%20vorrei%20ordinare%20da%20Sant%27Eustachio%20Il%20Caff%C3%A8.">Ordina su WhatsApp</a></p>
+</section>
+
+<section class="page" id="pg-noi">
+  <h2>Chi siamo</h2>
+  <p>La storia di Sant'Eustachio comincia nel 1938, quando i fratelli Ricci rilevano la torrefazione in Piazza Sant'Eustachio. Da allora il caffè viene tostato a legna, lentamente, per esaltare dolcezza e profumi della miscela 100% arabica importata direttamente dal Sud America.</p>
+  <p>Oggi il locale è un punto di riferimento per romani e viaggiatori: si entra, si paga alla cassa e si gusta l'espresso al banco, tra mosaici storici e l'inconfondibile insegna blu e gialla.</p>
+  <h3>Galleria</h3>
+  <div class="gal"><div class='tile' style='--g1:#1d3a5f;--g2:#c9a227'><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 5c0-1.2 1-1.2 1-2.4M12 5c0-1.2 1-1.2 1-2.4"/></svg><b>Il Gran Caffè</b><span>Espresso dolce e cremoso</span></div><div class='tile' style='--g1:#3a5a80;--g2:#1d3a5f'><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M4 9l1-5h14l1 5M4 9v11h16V9M4 9h16M9 20v-6h6v6"/></svg><b>La torrefazione</b><span>Tostatura a legna dal 1938</span></div><div class='tile' style='--g1:#c9a227;--g2:#8a6d1f'><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M3 15c2-5 5-8 9-8s7 3 9 8c-2 1.5-4 1.5-5.5.5C14 14 13 13 12 13s-2 1-3.5 2.5C7 16.5 5 16.5 3 15z"/><path d="M8 15l1.5-3M16 15l-1.5-3"/></svg><b>La colazione</b><span>Cornetti e maritozzi</span></div><div class='tile' style='--g1:#7a5a3a;--g2:#4a3520'><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M4 13h16v6H4z"/><path d="M6 13v-3h12v3"/><path d="M12 10V6"/><circle cx="12" cy="5" r="1" fill="#fff"/></svg><b>I dolci</b><span>Torte e biscotti artigianali</span></div><div class='tile' style='--g1:#5a7a5f;--g2:#2f4a33'><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M6 3h12l-2 7a5 5 0 0 1-8 0L6 3z"/><path d="M12 15v6M8 21h8"/></svg><b>Il dopocena</b><span>Aperto fino a tardi</span></div><div class='tile' style='--g1:#8c2f2f;--g2:#5a1f1f'><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M12 20s-7-4.3-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.7-9 9-9 9z"/></svg><b>Il cuore di Roma</b><span>Tra Pantheon e Navona</span></div></div>
+  <p class="note">Immagini illustrative del locale e dei prodotti.</p>
+</section>
+
+<section class="page" id="pg-contatti">
+  <h2>Contatti</h2>
+  <div class="info">
+    <p><b>Indirizzo:</b> Piazza Sant&#x27;Eustachio 82, 00186 Roma — Centro Storico</p>
+    <p><b>Telefono:</b> <a href="tel:+390668802048">+39 06 6880 2048</a></p>
+    <p><b>WhatsApp:</b> <a href="https://wa.me/390668802048">Scrivici su WhatsApp</a></p>
+    <p><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Piazza%20Sant%27Eustachio%2082%2C%2000186%20Roma">Apri in Google Maps</a></p>
+  </div>
+  <h3>Orari di apertura</h3>
+  <table class="hours"><tr><td>Domenica – Giovedì</td><td>7:30 – 1:00</td></tr><tr><td>Venerdì</td><td>7:30 – 1:30</td></tr><tr><td>Sabato</td><td>7:30 – 2:00</td></tr></table>
+  <h3>Scrivici / Ordina</h3>
+  <p>Compila il modulo: si aprirà WhatsApp con il messaggio già pronto.</p>
+  <form onsubmit="return sendWA(event)">
+    <label for="f-nome">Nome</label>
+    <input id="f-nome" type="text" required placeholder="Il tuo nome">
+    <label for="f-tel">Telefono (facoltativo)</label>
+    <input id="f-tel" type="tel" placeholder="Es. 333 1234567">
+    <label for="f-msg">Messaggio / ordine</label>
+    <textarea id="f-msg" required placeholder="Es. Vorrei prenotare un tavolo per 2 persone domani alle 9:00, oppure ordinare 4 maritozzi con la panna."></textarea>
+    <br><button class="btn wa" type="submit">Invia con WhatsApp</button>
+    <a class="btn ghost" href="tel:+390668802048">Chiama invece</a>
+  </form>
+</section>
+</main>
+
+<footer>
+  <p><b>Sant&#x27;Eustachio Il Caffè</b> · Piazza Sant&#x27;Eustachio 82, 00186 Roma</p>
+  <p>Tel. <a href="tel:+390668802048" style="color:#fff">+39 06 6880 2048</a></p>
+  <p class="disc">Sito dimostrativo — i contenuti, i prezzi e gli orari sono indicativi e possono variare.</p>
+</footer>
+
+<script>
+var WA="390668802048";
+function go(p){
+  document.querySelectorAll('section.page').forEach(function(s){s.classList.remove('on')});
+  document.getElementById('pg-'+p).classList.add('on');
+  document.querySelectorAll('#nav button').forEach(function(x){x.classList.toggle('on',x.dataset.p===p)});
+  if(location.hash!=='#'+p) history.replaceState(null,'','#'+p);
+  window.scrollTo(0,0);
+}
+function sendWA(e){
+  e.preventDefault();
+  var n=document.getElementById('f-nome').value.trim();
+  var t=document.getElementById('f-tel').value.trim();
+  var m=document.getElementById('f-msg').value.trim();
+  var txt='Buongiorno, sono '+n+'.'+(t?' Tel: '+t+'.':'')+' '+m;
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(txt),'_blank');
+  return false;
+}
+window.addEventListener('hashchange',function(){
+  var p=location.hash.replace('#','');
+  if(['home','menu','noi','contatti'].indexOf(p)>=0) go(p);
+});
+(function(){
+  var p=location.hash.replace('#','');
+  if(['menu','noi','contatti'].indexOf(p)>=0) go(p);
+})();
+</script>
+</body>
+</html>

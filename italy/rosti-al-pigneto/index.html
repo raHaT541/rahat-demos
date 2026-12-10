@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rosti al Pigneto — Ristorante a Roma · Pigneto</title>
+<meta name="description" content="Rosti al Pigneto, Ristorante · Pizzeria · Griglieria a Roma (Pigneto). Via Bartolomeo d&#x27;Alviano 65, 00176 Roma. Tel. +39 06 8685 1268.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%232e7d32%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2742%27%20font-family%3D%27Georgia%27%20font-size%3D%2726%27%20font-weight%3D%27bold%27%20fill%3D%27%23fff%27%20text-anchor%3D%27middle%27%3ERO%3C%2Ftext%3E%3C%2Fsvg%3E">
+<style>:root{--acc:#2e7d32;--acc2:#1b4d1f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',serif;font-size:14.5px;line-height:1.55;color:#2b2622;background:#faf6f1}
+a{color:var(--acc)}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #e8ddd2;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.top{max-width:960px;margin:0 auto;padding:10px 14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:9px;text-decoration:none;color:#2b2622}
+.mark{width:38px;height:38px;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;flex:none}
+.logo b{font-size:16px;line-height:1.15;display:block}
+.logo small{font-size:11px;color:#8a7d72;font-family:Arial,sans-serif;letter-spacing:.4px}
+nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+nav button{font-family:Arial,sans-serif;font-size:12.5px;padding:7px 11px;border:1px solid #e0d5c8;background:#fff;color:#5c534a;border-radius:20px;cursor:pointer}
+nav button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+main{max-width:960px;margin:0 auto;padding:0 14px 30px}
+.page{display:none}.page.on{display:block}
+.hero{border-radius:0 0 14px 14px;padding:38px 20px 30px;color:#fff;background:linear-gradient(135deg,var(--acc),var(--acc2));text-align:center}
+.hero h1{font-size:26px;line-height:1.2;margin-bottom:6px}
+.hero p{font-size:14px;opacity:.95;max-width:560px;margin:0 auto 14px}
+.hero .tag{display:inline-block;font-family:Arial,sans-serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;background:rgba(255,255,255,.18);padding:4px 10px;border-radius:20px;margin-bottom:10px}
+.btn{display:inline-block;font-family:Arial,sans-serif;font-size:13px;padding:8px 14px;border-radius:22px;text-decoration:none;margin:3px;cursor:pointer;border:0}
+.btn.acc{background:var(--acc);color:#fff}
+.btn.ghost{background:#fff;color:var(--acc);border:1px solid var(--acc)}
+.btn.wa{background:#1faa55;color:#fff}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0}
+.card{background:#fff;border:1px solid #eee2d5;border-radius:10px;padding:13px}
+.card h3{font-size:14px;margin-bottom:4px;color:var(--acc)}
+.card p{font-size:13px;color:#5c534a}
+h2{font-size:20px;margin:22px 0 4px;color:#2b2622}
+.sub{font-size:13px;color:#8a7d72;margin-bottom:12px}
+.menu-sec{background:#fff;border:1px solid #eee2d5;border-radius:10px;padding:14px;margin-bottom:12px}
+.menu-sec h3{font-size:15px;color:var(--acc);border-bottom:1px solid #f0e6da;padding-bottom:6px;margin-bottom:8px}
+.mi{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px dotted #e8ddd2}
+.mi:last-child{border-bottom:0}
+.mi b{font-weight:400;font-size:14px}
+.mi span{font-size:12.5px;color:#8a7d72;display:block}
+.mi .pr{font-weight:700;white-space:nowrap;color:#2b2622}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:12px 0}
+.tile{border-radius:10px;min-height:110px;display:flex;align-items:flex-end;padding:10px;color:#fff;font-family:Arial,sans-serif;font-size:12.5px;font-weight:700;text-shadow:0 1px 3px rgba(0,0,0,.5)}
+.tile small{display:block;font-weight:400;opacity:.9}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:560px){.two{grid-template-columns:1fr}.hero h1{font-size:22px}body{font-size:14px}}
+.box{background:#fff;border:1px solid #eee2d5;border-radius:10px;padding:14px;margin-bottom:12px}
+.box h3{font-size:15px;color:var(--acc);margin-bottom:6px}
+.box p,.box li{font-size:13.5px;color:#5c534a}
+.box ul{list-style:none}.box li{padding:3px 0}
+form label{display:block;font-family:Arial,sans-serif;font-size:12px;color:#5c534a;margin:9px 0 3px}
+form input,form select,form textarea{width:100%;font-family:Arial,sans-serif;font-size:14px;padding:8px 10px;border:1px solid #d8cbbd;border-radius:8px;background:#fffdfb}
+.note{font-size:12.5px;color:#8a7d72;background:#fdf3e3;border:1px solid #f0dcb8;border-radius:8px;padding:9px 11px;margin:10px 0}
+footer{max-width:960px;margin:0 auto;padding:16px 14px 26px;text-align:center;font-family:Arial,sans-serif;font-size:11.5px;color:#a39385}
+footer a{color:#a39385}
+</style></head>
+<body>
+<header><div class="top">
+<a class="logo" href="#home" onclick="show('home');return false"><span class="mark">RO</span><span><b>Rosti al Pigneto</b><small>Ristorante · Pizzeria · Griglieria · Pigneto · ROMA</small></span></a>
+<nav>
+<button data-p="home" onclick="show('home')">Home</button>
+<button data-p="menu" onclick="show('menu')">Men&ugrave;</button>
+<button data-p="chi" onclick="show('chi')">Chi Siamo</button>
+<button data-p="contatti" onclick="show('contatti')">Contatti</button>
+</nav></div></header>
+<main>
+<section class="page" id="home">
+<div class="hero"><span class="tag">Pigneto · Roma</span><h1>Rosti al Pigneto</h1><p>La fattoria dei buoni sapori al Pigneto: ristorante, pizzeria e griglieria, con tavoli in veranda e in giardino.</p>
+<a class="btn ghost" href="#menu" onclick="show('menu');return false">Vedi il men&ugrave;</a>
+<a class="btn wa" href="https://wa.me/390686851268" target="_blank" rel="noopener">WhatsApp</a>
+<a class="btn acc" href="tel:+390686851268">Chiama +39 06 8685 1268</a></div>
+<div class="cards"><div class='card'><h3>Cucina di famiglia</h3><p>Sapori genuini, come a casa.</p></div><div class='card'><h3>Pizzeria e griglieria</h3><p>Pizza, carne alla griglia e aperitivo.</p></div><div class='card'><h3>Giardino e veranda</h3><p>Spazio all&#x27;aperto per famiglie e bambini.</p></div></div>
+<div class="box"><h3>Perch&eacute; sceglierci</h3><p>Rosti è uno degli indirizzi più versatili del Pigneto: tavoli dentro, in veranda e in giardino, cucina familiare, pizzeria e griglieria. Un locale informale dove mangiare, chiacchierare e far giocare i bambini.</p></div>
+<div class="note">Orari: Orari da confermare — pranzo e cena, tutti i giorni</div>
+</section>
+<section class="page" id="menu">
+<h2>Men&ugrave;</h2><p class="sub">Prezzi in euro. I piatti possono variare secondo la stagione e la disponibilit&agrave; del mercato.</p>
+<div class='menu-sec'><h3>Antipasti</h3><div class='mi'><div><b>Bruschetta mista</b><span>Pomodoro, olive, funghi</span></div><div class='pr'>€ 6,00</div></div><div class='mi'><div><b>Tagliere di salumi e formaggi</b><span>Selezione della casa</span></div><div class='pr'>€ 12,00</div></div><div class='mi'><div><b>Supplì al telefono</b><span>Classico romano</span></div><div class='pr'>€ 3,00</div></div><div class='mi'><div><b>Fiori di zucca</b><span>Fritti con alici</span></div><div class='pr'>€ 6,00</div></div></div><div class='menu-sec'><h3>Pizze</h3><div class='mi'><div><b>Margherita</b><span>Pomodoro, fior di latte, basilico</span></div><div class='pr'>€ 8,00</div></div><div class='mi'><div><b>Diavola</b><span>Pomodoro, mozzarella, salame piccante</span></div><div class='pr'>€ 10,00</div></div><div class='mi'><div><b>Capricciosa</b><span>Prosciutto, funghi, carciofi, olive</span></div><div class='pr'>€ 11,00</div></div><div class='mi'><div><b>Quattro formaggi</b><span>Mozzarella, gorgonzola, fontina, parmigiano</span></div><div class='pr'>€ 11,00</div></div><div class='mi'><div><b>Rosti</b><span>La pizza della casa, con patate e salsiccia</span></div><div class='pr'>€ 12,00</div></div></div><div class='menu-sec'><h3>Griglia e secondi</h3><div class='mi'><div><b>Grigliata mista</b><span>Carne alla griglia per due persone</span></div><div class='pr'>€ 28,00</div></div><div class='mi'><div><b>Tagliata di manzo</b><span>Con rucola e grana</span></div><div class='pr'>€ 19,00</div></div><div class='mi'><div><b>Salsiccia alla griglia</b><span>Con patate al forno</span></div><div class='pr'>€ 13,00</div></div><div class='mi'><div><b>Pollo alla griglia</b><span>Con insalata mista</span></div><div class='pr'>€ 12,00</div></div></div><div class='menu-sec'><h3>Dolci</h3><div class='mi'><div><b>Tiramisù</b><span>Fatto in casa</span></div><div class='pr'>€ 6,00</div></div><div class='mi'><div><b>Panna cotta</b><span>Con coulis di frutti di bosco</span></div><div class='pr'>€ 5,00</div></div><div class='mi'><div><b>Gelato artigianale</b><span>Due gusti</span></div><div class='pr'>€ 4,00</div></div></div>
+<p class="sub">Allergeni e intolleranze: chiedi al personale, ti aiuteremo volentieri. Coperto &euro; 2,00.</p>
+</section>
+<section class="page" id="chi">
+<h2>Chi Siamo</h2><p class="sub">La fattoria dei buoni sapori</p>
+<p style="margin-bottom:12px">Rosti al Pigneto è ristorante, pizzeria e griglieria: un locale informale con un ampio spazio interno, una veranda e un giardino con murales. La cucina ricorda le atmosfere familiari, con piatti genuini e una buona scelta per l&#x27;aperitivo.</p>
+<div class="gal"><div class='tile' style='background:linear-gradient(135deg,#b3541e,#7a2e12)'><div>Pizza Rosti<small>La pizza della casa</small></div></div><div class='tile' style='background:linear-gradient(135deg,#5b7a3a,#2f4a1e)'><div>Grigliata mista<small>Carne alla griglia</small></div></div><div class='tile' style='background:linear-gradient(135deg,#8a2f2b,#5c1d1a)'><div>Pasta fresca<small>Fatta in casa</small></div></div><div class='tile' style='background:linear-gradient(135deg,#c08a2d,#7a5514)'><div>Aperitivo<small>In giardino</small></div></div><div class='tile' style='background:linear-gradient(135deg,#1f4e5f,#12303c)'><div>Tiramisù<small>Il dolce della casa</small></div></div><div class='tile' style='background:linear-gradient(135deg,#7a5c2e,#4a3517)'><div>Il giardino<small>Veranda e tavoli all&#x27;aperto</small></div></div></div>
+<div class="box"><h3>Il quartiere</h3><p>Il Pigneto è il quartiere creativo di Roma: isola pedonale, murales, locali e botteghe. Rosti si trova in Via Bartolomeo d&#x27;Alviano, a pochi minuti da Porta Maggiore.</p></div>
+</section>
+<section class="page" id="contatti">
+<h2>Contatti e prenotazioni</h2>
+
+<div class="two">
+<div class="box"><h3>Dove siamo</h3>
+<p><b>Rosti al Pigneto</b><br>Via Bartolomeo d&#x27;Alviano 65, 00176 Roma<br>Pigneto, Roma</p>
+<p style="margin-top:8px">Tel. <a href="tel:+390686851268">+39 06 8685 1268</a><br>
+WhatsApp: <a href="https://wa.me/390686851268" target="_blank" rel="noopener">+39 06 8685 1268</a></p>
+<p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Via+Bartolomeo+d&#x27;Alviano+65,+00176+Roma,+Roma" target="_blank" rel="noopener">Apri in Google Maps &rarr;</a></p>
+<h3 style="margin-top:12px">Orari</h3><p>Orari da confermare — pranzo e cena, tutti i giorni</p></div>
+<div class="box"><h3>Prenota un tavolo</h3>
+<form onsubmit="return prenota(event)">
+<label for="nome">Nome e cognome</label><input id="nome" name="nome" required placeholder="Es. Maria Rossi">
+<label for="data">Data e ora</label><input id="data" name="data" type="text" required placeholder="Es. sabato 20 dicembre, ore 20:00">
+<label for="persone">Persone</label><select id="persone" name="persone"><option>2 persone</option><option>3 persone</option><option>4 persone</option><option>5 persone</option><option>6 persone</option><option>Pi&ugrave; di 6 persone</option></select>
+<label for="msg">Note (facoltativo)</label><textarea id="msg" name="msg" rows="2" placeholder="Es. tavolo all'aperto, seggiolone per bimbi..."></textarea>
+<button class="btn wa" type="submit" style="margin-top:10px">Invia la prenotazione su WhatsApp</button>
+</form></div></div>
+</section>
+</main>
+<footer><p><b>Rosti al Pigneto</b> · Via Bartolomeo d&#x27;Alviano 65, 00176 Roma · Tel. +39 06 8685 1268</p>
+<p style="margin-top:6px">Sito dimostrativo &mdash; i contenuti, i prezzi e gli orari sono indicativi e possono variare. Verifica sempre telefonicamente prima della visita.</p></footer>
+<script>
+function show(id){document.querySelectorAll('.page').forEach(function(p){p.classList.remove('on')});
+document.getElementById(id).classList.add('on');
+document.querySelectorAll('nav button').forEach(function(b){b.classList.toggle('on',b.dataset.p===id)});
+if(location.hash!=='#'+id){history.replaceState(null,'','#'+id)}window.scrollTo(0,0)}
+window.addEventListener('load',function(){var h=(location.hash||'#home').slice(1);
+if(!document.getElementById(h))h='home';show(h)});
+function prenota(ev){ev.preventDefault();
+var f=ev.target,n=f.nome.value.trim(),d=f.data.value,p=f.persone.value,m=f.msg.value.trim();
+var t='Buongiorno, sono '+n+'. Vorrei prenotare un tavolo per '+p+' persone il '+d+(m?'. Note: '+m:'')+'. Grazie!';
+window.open('https://wa.me/390686851268?text='+encodeURIComponent(t),'_blank');return false}
+</script>
+</body></html>

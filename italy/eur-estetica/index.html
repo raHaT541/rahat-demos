@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eur Estetica — EUR | Roma</title>
+<meta name="description" content="Eur Estetica, Beauty center all&#x27;EUR a Roma (EUR). Viale Pasteur 70, 00144 Roma. Tel +39 06 5917 607.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%239c5a6e'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='30' font-weight='bold' fill='%23fff' text-anchor='middle'%3EEE%3C/text%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+:root{--bg:#fbf6f3;--ink:#33272b;--mut:#7a6a6e;--acc:#9c5a6e;--acc2:#d9a5b3;--card:#fff;--line:#ecdcd9}
+
+body{font-family:Georgia,'Times New Roman',serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.55}
+body,sans,button,input,select,textarea{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+h1,h2,h3,.serif{font-family:Georgia,'Times New Roman',serif}
+a{color:var(--acc)}
+.wrap{max-width:920px;margin:0 auto;padding:0 14px}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0}
+.logo{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink)}
+.logo .mark{width:38px;height:38px;border-radius:10px;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-weight:700;font-size:17px;flex:none}
+.logo b{font-size:16px;line-height:1.15;display:block}
+.logo small{font-size:11px;color:var(--mut);letter-spacing:.08em;text-transform:uppercase}
+.tel-top{font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:4px;overflow-x:auto;padding:0 0 8px;-webkit-overflow-scrolling:touch}
+nav a{flex:none;font-size:13px;padding:6px 11px;border-radius:20px;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:#fff}
+nav a.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.hero{background:linear-gradient(135deg,#6e3a4a,#c98a9b);color:#fff;padding:34px 0 30px}
+.hero h1{font-size:26px;line-height:1.2;margin-bottom:8px}
+.hero p{font-size:14px;opacity:.94;max-width:560px}
+.hero .tag{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:4px 9px;border-radius:20px;margin-bottom:12px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.btn{display:inline-block;font-size:13.5px;font-weight:600;padding:9px 16px;border-radius:22px;text-decoration:none;border:1px solid transparent}
+.btn.wa{background:#25d366;color:#fff}
+.btn.tel{background:#fff;color:var(--ink)}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn.dark{background:var(--ink);color:#fff}
+section.page{display:none;padding:22px 0 30px}
+section.page.on{display:block}
+h2{font-size:20px;margin-bottom:4px}
+.sub{color:var(--mut);font-size:13.5px;margin-bottom:16px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:560px){.cards{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px}
+.card h3{font-size:15px;margin-bottom:3px}
+.card p{font-size:13px;color:var(--mut)}
+.price{float:right;font-weight:700;color:var(--acc);font-size:14px}
+.list{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.row{display:flex;justify-content:space-between;gap:12px;padding:12px 14px;border-bottom:1px solid var(--line);font-size:14px}
+.row:last-child{border-bottom:0}
+.row small{display:block;color:var(--mut);font-size:12.5px}
+.row b{white-space:nowrap;color:var(--acc)}
+.note{font-size:12.5px;color:var(--mut);margin-top:10px}
+.gal{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+@media(max-width:560px){.gal{grid-template-columns:1fr 1fr}}
+.tile{border-radius:12px;min-height:104px;display:flex;align-items:flex-end;padding:10px;color:#fff;font-size:13px;font-weight:600;text-shadow:0 1px 4px rgba(0,0,0,.35)}
+.info{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px;font-size:14px}
+.info p{margin-bottom:7px}
+.hours{width:100%;border-collapse:collapse;font-size:13.5px}
+.hours td{padding:6px 2px;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right}
+form label{display:block;font-size:13px;font-weight:600;margin:10px 0 4px}
+form input,form select,form textarea{width:100%;font-size:14px;padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:#fff}
+form textarea{min-height:74px;resize:vertical}
+footer{border-top:1px solid var(--line);padding:16px 0 26px;font-size:12px;color:var(--mut);text-align:center}
+footer a{color:var(--mut)}
+@media(max-width:380px){.hero h1{font-size:23px}h2{font-size:18px}body{font-size:14px}}
+</style></head>
+<body>
+<header><div class="wrap">
+<div class="topbar">
+<a class="logo" href="#home" data-nav="home"><span class="mark">EE</span><span><b>Eur Estetica</b><small>EUR · Roma</small></span></a>
+<a class="tel-top" href="tel:+39065917607">☎ +39 06 5917 607</a>
+</div>
+<nav>
+<a href="#home" data-nav="home" class="on">Home</a>
+<a href="#servizi" data-nav="servizi">Servizi &amp; Prezzi</a>
+<a href="#chi-siamo" data-nav="chi-siamo">Chi Siamo</a>
+<a href="#contatti" data-nav="contatti">Contatti</a>
+</nav></div></header>
+
+<section class="hero"><div class="wrap">
+<span class="tag">EUR · Roma</span>
+<h1>Il tuo beauty center all&#x27;EUR, a due passi dalla metro.</h1>
+<p>Eur Estetica è un beauty center all&#x27;EUR, in Viale Pasteur 70 — a soli 100 metri dalla fermata Metro B EUR Palasport. Trattamenti viso, corpo, mani e piedi in un ambiente curato e rilassante.</p>
+<div class="btns">
+<a class="btn wa" href="https://wa.me/393921675736?text=Buongiorno%20Eur%20Estetica!%20Vorrei%20prenotare%20un%20appuntamento.">WhatsApp</a>
+<a class="btn tel" href="tel:+39065917607">Chiama ora</a>
+<a class="btn ghost" href="#servizi" data-nav="servizi">Vedi i prezzi</a>
+</div></div></section>
+
+<main class="wrap">
+<section class="page on" id="pg-home">
+<h2>Bellezza e benessere, all&#x27;EUR</h2><p class="sub">I trattamenti più richiesti del centro.</p>
+<div class="cards">
+<div class="card"><h3>Pulizia viso</h3><p>Pelle luminosa e detersa in profondità.</p></div>
+<div class="card"><h3>Massaggio rilassante</h3><p>50 minuti di puro relax.</p></div>
+<div class="card"><h3>Manicure &amp; pedicure</h3><p>Mani e piedi sempre in ordine.</p></div>
+<div class="card"><h3>Ceretta completa</h3><p>Pelle liscia, con prodotti delicati.</p></div>
+</div>
+<p class="note">Siamo al 5° piano in Viale Pasteur 70, vicinissimi alla metro B EUR Palasport.</p>
+<div class="btns"><a class="btn dark" href="#contatti" data-nav="contatti">Prenota un appuntamento</a></div>
+</section>
+
+<section class="page" id="pg-servizi">
+<h2>Servizi &amp; Prezzi</h2><p class="sub">Prezzi indicativi — il prezzo finale viene confermato in salone al momento della prenotazione.</p>
+<div class="list"><div class="row"><span>Pulizia viso<small>Detersione profonda e idratazione</small></span><b>€ 45</b></div>
+<div class="row"><span>Massaggio rilassante 50&#x27;<small>Rilassante, viso e corpo</small></span><b>€ 50</b></div>
+<div class="row"><span>Ceretta completa<small>Gambe, braccia e zone delicate</small></span><b>€ 35</b></div>
+<div class="row"><span>Manicure<small>Con smalto classico</small></span><b>€ 25</b></div>
+<div class="row"><span>Pedicure<small>Estetica e benessere del piede</small></span><b>€ 30</b></div>
+<div class="row"><span>Trattamento corpo<small>Rimodellante e drenante</small></span><b>€ 60</b></div></div>
+<p class="note">Hai un'esigenza particolare? Scrivici su WhatsApp e ti faremo un preventivo senza impegno.</p>
+<div class="btns"><a class="btn wa" href="https://wa.me/393921675736?text=Buongiorno%20Eur%20Estetica!%20Vorrei%20prenotare%20un%20appuntamento.">Chiedi su WhatsApp</a></div>
+</section>
+
+<section class="page" id="pg-chi-siamo">
+<h2>Chi Siamo</h2><p class="sub">Un beauty center accogliente nel cuore dell&#x27;EUR.</p>
+<div class="info"><p>Eur Estetica ti accoglie in un ambiente luminoso e tranquillo, a due passi dalla metro: un team di estetiste qualificate per la cura quotidiana di viso, corpo, mani e piedi.</p><p>Ogni trattamento inizia da una consulenza: scegliamo insieme il percorso più adatto alla tua pelle e alle tue esigenze.</p></div>
+<h2 style="margin-top:20px">Galleria</h2><p class="sub">Uno sguardo al nostro stile — immagini dimostrative.</p>
+<div class="gal"><div class="tile" style="background:linear-gradient(135deg,#9c5a6e,#d9a5b3)">Trattamenti viso</div>
+<div class="tile" style="background:linear-gradient(135deg,#7a4a5e,#c98a9b)">Relax &amp; massaggi</div>
+<div class="tile" style="background:linear-gradient(135deg,#b07a8a,#e3b7c2)">Mani &amp; piedi</div>
+<div class="tile" style="background:linear-gradient(135deg,#8a4a5e,#d9a5b3)">Epilazione &amp; cura</div>
+<div class="tile" style="background:linear-gradient(135deg,#6e3a4a,#c98a9b)">Il centro</div>
+<div class="tile" style="background:linear-gradient(135deg,#a86a7e,#e8c3cc)">Dettagli &amp; stile</div></div>
+</section>
+
+<section class="page" id="pg-contatti">
+<h2>Contatti</h2><p class="sub">Ti aspettiamo — prenota in pochi secondi.</p>
+<div class="info">
+<p><b>Indirizzo:</b> Viale Pasteur 70, 00144 Roma</p>
+<p><b>Telefono:</b> <a href="tel:+39065917607">+39 06 5917 607</a> · <a href="tel:+393921675736">+39 392 167 5736</a></p>
+<p><b>WhatsApp:</b> <a href="https://wa.me/393921675736">scrivici su WhatsApp</a></p>
+<p><b>Zona:</b> EUR, Roma — <a href="https://www.google.com/maps/search/?api=1&amp;query=Viale+Pasteur+70,+00144+Roma,Roma" target="_blank" rel="noopener">Apri in Google Maps</a></p>
+<table class="hours"><tr><td>Lunedì – Venerdì</td><td>Orari da confermare</td></tr>
+<tr><td>Sabato</td><td>Orari da confermare</td></tr>
+<tr><td>Domenica</td><td>Orari da confermare</td></tr></table>
+<p class="note">Orari indicativi: Orari da confermare con il centro.</p>
+</div>
+<h2 style="margin-top:20px">Prenota online</h2><p class="sub">Compila il modulo: si aprirà WhatsApp con il messaggio già pronto da inviare.</p>
+<form id="bk">
+<label for="f-nome">Nome e cognome</label><input id="f-nome" required placeholder="Es. Mario Rossi">
+<label for="f-serv">Servizio</label><select id="f-serv"><option>Pulizia viso — € 45</option>
+<option>Massaggio rilassante 50&#x27; — € 50</option>
+<option>Ceretta completa — € 35</option>
+<option>Manicure — € 25</option>
+<option>Pedicure — € 30</option>
+<option>Trattamento corpo — € 60</option></select>
+<label for="f-giorno">Giorno preferito</label><input id="f-giorno" type="date">
+<label for="f-ora">Orario preferito</label><select id="f-ora"><option>Mattina</option><option>Primo pomeriggio</option><option>Tardo pomeriggio</option><option>Sera</option></select>
+<label for="f-msg">Note</label><textarea id="f-msg" placeholder="Es. preferisco il pomeriggio, primo appuntamento disponibile…"></textarea>
+<div class="btns"><button class="btn wa" type="submit" style="border:0;cursor:pointer">Invia la prenotazione su WhatsApp</button></div>
+</form>
+</section>
+</main>
+<footer><div class="wrap">
+<p><b>Eur Estetica</b> · Viale Pasteur 70, 00144 Roma · <a href="tel:+39065917607">+39 06 5917 607</a></p>
+<p>Sito dimostrativo — prezzi e orari indicativi, da confermare con il salone.</p>
+</div></footer>
+<script>
+var WA="393921675736",NAME="Eur Estetica";
+function show(p){document.querySelectorAll('section.page').forEach(function(s){s.classList.remove('on')});
+var el=document.getElementById('pg-'+p);if(el)el.classList.add('on');
+document.querySelectorAll('nav a').forEach(function(a){a.classList.toggle('on',a.dataset.nav===p)});
+window.scrollTo({top:0,behavior:'smooth'});}
+function route(){var h=(location.hash||'#home').replace('#','');if(['home','servizi','chi-siamo','contatti'].indexOf(h)<0)h='home';show(h);}
+window.addEventListener('hashchange',route);
+document.querySelectorAll('[data-nav]').forEach(function(a){a.addEventListener('click',function(){setTimeout(route,0)})});
+route();
+document.getElementById('bk').addEventListener('submit',function(e){e.preventDefault();
+var n=document.getElementById('f-nome').value.trim(),s=document.getElementById('f-serv').value,
+g=document.getElementById('f-giorno').value,o=document.getElementById('f-ora').value,
+m=document.getElementById('f-msg').value.trim();
+var t='Buongiorno '+NAME+'! Sono '+n+'. Vorrei prenotare: '+s+(g?' — giorno: '+g:'')+' — orario: '+o+(m?'. Note: '+m:'')+' Grazie!';
+window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank');});
+</script>
+</body></html>

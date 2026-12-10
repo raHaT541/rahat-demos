@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Silver Beauty Studio | Studio za nokte i ljepotu Slavonski Brod</title>
+<meta name="description" content="Silver Beauty Studio — Studio za nokte i ljepotu u Slavonski Brod. Nokti koji sjaje — baš kao i vi. Ul. Josipa Jurja Strossmayera 29, 35000 Slavonski Brod. Tel: +385 91 600 7938.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238d8d9b'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Georgia,serif' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<style>
+:root{--acc:#8d8d9b;--soft:#f4f4f7;--dark:#2b2b33;--ink:#22252a;--mut:#5c6470;--line:#e8e6e3;--bg:#fffdfb}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;color:var(--ink);background:var(--bg);font-size:15px;line-height:1.55}
+a{color:var(--acc);text-decoration:none}
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.nav{max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:10px 16px;gap:10px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:700;font-size:1.02rem;color:var(--dark);letter-spacing:.2px}
+.logo-mark{width:36px;height:36px;border-radius:10px;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:1.15rem;flex:none}
+.logo small{display:block;font-size:.68rem;font-weight:600;color:var(--mut);letter-spacing:.12em;text-transform:uppercase}
+nav ul{list-style:none;display:flex;gap:18px}
+nav a{color:var(--ink);font-size:.88rem;font-weight:600}
+nav a:hover{color:var(--acc)}
+.btn{display:inline-block;background:var(--acc);color:#fff;padding:8px 16px;border-radius:999px;font-size:.88rem;font-weight:700;border:0;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--acc);border:1.5px solid var(--acc)}
+.btn:hover{opacity:.88}
+main{max-width:1080px;margin:0 auto;padding:0 16px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center;padding:44px 0 34px}
+.hero h1{font-family:Georgia,serif;font-size:2.15rem;line-height:1.15;color:var(--dark);margin:10px 0 10px}
+.hero p{color:var(--mut);font-size:.98rem;max-width:52ch}
+.eyebrow{color:var(--acc);font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.hero .meta{margin-top:16px;font-size:.86rem;color:var(--mut)}
+.hero .meta b{color:var(--ink)}
+.hero-card{background:linear-gradient(150deg,var(--acc),var(--dark));border-radius:18px;color:#fff;padding:26px 22px;box-shadow:0 12px 30px rgba(0,0,0,.14)}
+.hero-card h2{font-family:Georgia,serif;font-size:1.35rem;margin-bottom:6px}
+.hero-card p{font-size:.9rem;opacity:.92}
+.hero-card .big{font-size:1.6rem;font-weight:800;margin:14px 0 4px}
+.hero-card .btn{background:#fff;color:var(--dark);margin-top:12px}
+section{padding:30px 0;border-top:1px solid var(--line)}
+section h2{font-family:Georgia,serif;font-size:1.5rem;color:var(--dark);margin-bottom:4px}
+section .sub{color:var(--mut);font-size:.9rem;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h3{font-size:1rem;color:var(--dark);margin-bottom:4px}
+.card p{font-size:.88rem;color:var(--mut)}
+.card .price{display:inline-block;margin-top:10px;background:#fff;border:1px solid var(--line);color:var(--acc);font-weight:700;font-size:.85rem;padding:3px 10px;border-radius:999px}
+table.price{width:100%;border-collapse:collapse;font-size:.92rem}
+table.price td{padding:9px 4px;border-bottom:1px solid var(--line)}
+table.price td:last-child{text-align:right;font-weight:700;color:var(--acc);white-space:nowrap}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tile{aspect-ratio:4/3;border-radius:14px;display:flex;align-items:flex-end;padding:12px;color:#fff;font-weight:700;font-size:.95rem;background:linear-gradient(135deg,var(--acc),var(--dark));text-shadow:0 1px 4px rgba(0,0,0,.35)}
+.tile:nth-child(2n){background:linear-gradient(135deg,var(--dark),var(--acc))}
+.tile:nth-child(3n){background:linear-gradient(160deg,var(--acc) 0%,#888 130%)}
+.hours-contact{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.hours-contact table{width:100%;border-collapse:collapse;font-size:.9rem}
+.hours-contact td{padding:7px 4px;border-bottom:1px solid var(--line)}
+.hours-contact td:last-child{text-align:right}
+form{display:grid;gap:10px}
+input,select,textarea{font:inherit;font-size:.92rem;padding:9px 11px;border:1px solid #cfcbc6;border-radius:9px;width:100%;background:#fff}
+label{font-size:.84rem;font-weight:600;color:var(--dark)}
+.form-ok{display:none;background:#e8f5e9;color:#256b2e;border-radius:9px;padding:10px 12px;font-size:.9rem;margin-top:6px}
+footer{background:var(--dark);color:#cfd3d8;margin-top:20px}
+footer .in{max-width:1080px;margin:0 auto;padding:24px 16px;font-size:.84rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer b{color:#fff}
+footer a{color:#fff}
+@media(max-width:760px){
+body{font-size:14px}
+.hero{grid-template-columns:1fr;padding:28px 0 22px;gap:18px}
+.hero h1{font-size:1.6rem}
+.grid,.gal{grid-template-columns:1fr 1fr}
+.hours-contact{grid-template-columns:1fr}
+nav ul{display:none}
+.btn{padding:8px 13px;font-size:.85rem}
+section h2{font-size:1.28rem}
+}
+@media(max-width:420px){.grid,.gal{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<div class="nav">
+<a class="logo" href="#pocetna"><span class="logo-mark">S</span><span>Silver Beauty<small>Studio za nokte i ljepotu · Slavonski Brod</small></span></a>
+<nav><ul>
+<li><a href="#pocetna">Početna</a></li>
+<li><a href="#usluge">Usluge</a></li>
+<li><a href="#cjenik">Cjenik</a></li>
+<li><a href="#galerija">Galerija</a></li>
+<li><a href="#kontakt">Kontakt</a></li>
+</ul></nav>
+<a class="btn" href="tel:+385916007938">Nazovi</a>
+</div>
+</header>
+<main>
+<section class="hero" id="pocetna">
+<div>
+<span class="eyebrow">Studio za nokte i ljepotu · Slavonski Brod</span>
+<h1>Nokti koji sjaje — baš kao i vi</h1>
+<p>Silver Beauty Studio u Slavonskom Brodu nudi vrhunsku manikuru, trajni lak i profesionalno šminkanje. Sterilizirani pribor, širok izbor boja i pažnja prema svakom detalju — zato se klijentice uvijek vraćaju.</p>
+<div class="cta">
+<a class="btn" href="tel:+385916007938">Rezerviraj: +385 91 600 7938</a>
+<a class="btn ghost" href="#cjenik">Pogledaj cjenik</a>
+</div>
+<p class="meta">★ 4,7 &nbsp;·&nbsp; 79 recenzija &nbsp;·&nbsp; Ul. Josipa Jurja Strossmayera 29, 35000 Slavonski Brod</p>
+</div>
+<div class="hero-card">
+<h2>Rezervirajte svoj termin</h2>
+<p>Nazovite nas ili pošaljite upit — javit ćemo se u najkraćem roku.</p>
+<p class="big">+385 91 600 7938</p>
+<p>Ul. Josipa Jurja Strossmayera 29, 35000 Slavonski Brod</p>
+<a class="btn" href="tel:+385916007938">Nazovi sada</a>
+</div>
+</section>
+
+<section id="usluge">
+<h2>Naše usluge</h2>
+<p class="sub">Kvaliteta, pažnja i proizvodi provjerenih brendova. <span lang="en">Quality service, every visit.</span></p>
+<div class="grid">
+<div class="card"><h3>Trajni lak</h3><p>Gel lak s velikim izborom boja, traje tjednima.</p><span class="price">od 20 €</span></div>
+<div class="card"><h3>Gel nokti</h3><p>Ugradnja i nadopuna gel noktiju.</p><span class="price">od 30 €</span></div>
+<div class="card"><h3>Manikura</h3><p>Klasična manikura i njega noktiju.</p><span class="price">od 12 €</span></div>
+<div class="card"><h3>Pedikura</h3><p>Njega stopala i lakiranje.</p><span class="price">od 18 €</span></div>
+<div class="card"><h3>Nail art</h3><p>Dizajn noktiju po vašoj želji.</p><span class="price">od 5 €</span></div>
+<div class="card"><h3>Šminkanje</h3><p>Dnevno i svečano šminkanje.</p><span class="price">od 25 €</span></div>
+</div>
+</section>
+
+<section id="cjenik">
+<h2>Cjenik</h2>
+<p class="sub">Okvirne cijene — točna cijena ovisi o duljini kose i odabranoj usluzi. Plaćanje gotovinom i karticama.</p>
+<table class="price">
+<tr><td>Trajni lak</td><td>od 20 €</td></tr>
+<tr><td>Gel nokti</td><td>od 30 €</td></tr>
+<tr><td>Manikura</td><td>od 12 €</td></tr>
+<tr><td>Pedikura</td><td>od 18 €</td></tr>
+<tr><td>Nail art</td><td>od 5 €</td></tr>
+<tr><td>Šminkanje</td><td>od 25 €</td></tr>
+</table>
+</section>
+
+<section id="galerija">
+<h2>Galerija</h2>
+<p class="sub">Djelić atmosfere i naših radova.</p>
+<div class="gal">
+<div class="tile">Trajni lak</div>
+<div class="tile">Gel nokti</div>
+<div class="tile">Nail art</div>
+<div class="tile">Manikura</div>
+<div class="tile">Pedikura</div>
+<div class="tile">Šminkanje</div>
+</div>
+</section>
+
+<section id="kontakt">
+<h2>Kontakt i radno vrijeme</h2>
+<p class="sub">Dođite ili nas nazovite — veselimo se vašem dolasku.</p>
+<div class="hours-contact">
+<div>
+<h3 style="font-size:1rem;margin-bottom:8px">Radno vrijeme</h3>
+<table><tr><td>Ponedjeljak – Petak</td><td>08:00 – 20:00</td></tr>
+<tr><td>Subota</td><td>Zatvoreno</td></tr>
+<tr><td>Nedjelja</td><td>Zatvoreno</td></tr></table>
+<p style="margin-top:14px;font-size:.9rem"><b>Adresa:</b> Ul. Josipa Jurja Strossmayera 29, 35000 Slavonski Brod<br>
+<b>Telefon:</b> <a href="tel:+385916007938">+385 91 600 7938</a><br>
+<b>Grad:</b> Slavonski Brod, Hrvatska</p>
+<p style="margin-top:12px"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Silver+Beauty+Studio+Slavonski+Brod" target="_blank" rel="noopener">Prikaži na karti</a></p>
+</div>
+<div>
+<h3 style="font-size:1rem;margin-bottom:8px">Pošaljite upit</h3>
+<form id="upit">
+<label for="ime">Ime i prezime</label>
+<input id="ime" required placeholder="Vaše ime">
+<label for="tel2">Telefon</label>
+<input id="tel2" required placeholder="+385 ...">
+<label for="usl">Usluga</label>
+<select id="usl"><option>Trajni lak</option>
+<option>Gel nokti</option>
+<option>Manikura</option>
+<option>Pedikura</option>
+<option>Nail art</option>
+<option>Šminkanje</option></select>
+<label for="por">Poruka</label>
+<textarea id="por" rows="3" placeholder="Željeni datum i termin..."></textarea>
+<button class="btn" type="submit">Pošalji upit</button>
+<p class="form-ok" id="ok">Hvala! Vaš upit je zaprimljen — javit ćemo se uskoro. Za brži dogovor nazovite +385 91 600 7938.</p>
+</form>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="in">
+<div><b>Silver Beauty Studio</b><br>Ul. Josipa Jurja Strossmayera 29, 35000 Slavonski Brod · +385 91 600 7938</div>
+<div>Studio za nokte i ljepotu · Slavonski Brod<br>Demo web stranica — primjer nove stranice salona.</div>
+</div>
+</footer>
+<script>
+document.getElementById('upit').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block';this.querySelector('button').textContent='Upit poslan ✓';});
+document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'});}});});
+</script>
+</body>
+</html>
